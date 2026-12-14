@@ -1,6 +1,6 @@
 {
   "board": {
-    "active_layer": 0,
+    "active_layer": 25,
     "active_layer_preset": "",
     "auto_track_width": true,
     "hidden_netclasses": [],
@@ -53,17 +53,17 @@
       "board_outline_area",
       "ly_points"
     ],
-    "visible_layers": "ffffffff_ffffffff_ffffffff_ffffffff",
+    "visible_layers": "00000000_00000000_00000008_02080007",
     "zone_display_mode": 0
   },
   "git": {
     "integration_disabled": false,
-    "repo_type": "",
+    "repo_type": "https",
     "repo_username": "",
     "ssh_key": ""
   },
   "meta": {
-    "filename": "mezclador tl074.kicad_prl",
+    "filename": "mezclador doble canal.kicad_prl",
     "version": 5
   },
   "net_inspector_panel": {
@@ -92,16 +92,16 @@
       9
     ],
     "col_widths": [
-      174,
-      159,
-      100,
+      162,
+      147,
+      96,
       112,
       105,
       117,
       116,
       119,
-      100,
-      100
+      91,
+      91
     ],
     "custom_group_rules": [],
     "expanded_rows": [],
